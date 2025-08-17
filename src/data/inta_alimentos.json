@@ -1,0 +1,625 @@
+{
+  "Panes, cereales, tubérculos y leguminosas frescas": {
+    "kcal_por_porcion": 140,
+    "items": [
+      {
+        "alimento": "Arroz blanco crudo",
+        "gramos_ml": 40,
+        "medida": "1/4 taza",
+        "notas": ""
+      },
+      {
+        "alimento": "Arroz integral crudo",
+        "gramos_ml": 40,
+        "medida": "1/4 taza",
+        "notas": "Alto en fibra (>3 g)"
+      },
+      {
+        "alimento": "Avena cruda",
+        "gramos_ml": 40,
+        "medida": "6 cucharadas",
+        "notas": ""
+      },
+      {
+        "alimento": "Avena cocida",
+        "gramos_ml": 120,
+        "medida": "3/4 taza",
+        "notas": "Aprox"
+      },
+      {
+        "alimento": "Pasta cruda",
+        "gramos_ml": 40,
+        "medida": "1/2 taza",
+        "notas": ""
+      },
+      {
+        "alimento": "Pasta cocida",
+        "gramos_ml": 110,
+        "medida": "3/4 taza",
+        "notas": ""
+      },
+      {
+        "alimento": "Quínoa cruda",
+        "gramos_ml": 40,
+        "medida": "4 cucharadas",
+        "notas": "Moderado en fibra (2–3 g)"
+      },
+      {
+        "alimento": "Mote trigo cocido",
+        "gramos_ml": 100,
+        "medida": "3/4 taza",
+        "notas": ""
+      },
+      {
+        "alimento": "Cuscús",
+        "gramos_ml": 40,
+        "medida": "1/4 taza",
+        "notas": ""
+      },
+      {
+        "alimento": "Sémola",
+        "gramos_ml": 40,
+        "medida": "3 cucharadas",
+        "notas": ""
+      },
+      {
+        "alimento": "Camote cocido",
+        "gramos_ml": 120,
+        "medida": "1/2 taza",
+        "notas": "Alto en fibra (>3 g)"
+      },
+      {
+        "alimento": "Papa cocida",
+        "gramos_ml": 150,
+        "medida": "1 unidad mediana",
+        "notas": ""
+      },
+      {
+        "alimento": "Choclo desgranado cocido",
+        "gramos_ml": 130,
+        "medida": "3/4 taza",
+        "notas": "Moderado en fibra"
+      },
+      {
+        "alimento": "Pan marraqueta",
+        "gramos_ml": 50,
+        "medida": "1/2 unidad",
+        "notas": ""
+      },
+      {
+        "alimento": "Pan hallulla",
+        "gramos_ml": 40,
+        "medida": "1/3 unidad",
+        "notas": ""
+      },
+      {
+        "alimento": "Pan molde",
+        "gramos_ml": 50,
+        "medida": "2 rebanadas",
+        "notas": ""
+      },
+      {
+        "alimento": "Pan pita",
+        "gramos_ml": 50,
+        "medida": "1/2 unidad",
+        "notas": ""
+      },
+      {
+        "alimento": "Tortilla de trigo",
+        "gramos_ml": 50,
+        "medida": "1 unidad grande",
+        "notas": ""
+      },
+      {
+        "alimento": "Tortilla de maíz",
+        "gramos_ml": 60,
+        "medida": "2 pequeñas",
+        "notas": ""
+      },
+      {
+        "alimento": "Galleta de agua/soda",
+        "gramos_ml": 40,
+        "medida": "7 unidades",
+        "notas": ""
+      },
+      {
+        "alimento": "Galleta integral",
+        "gramos_ml": 35,
+        "medida": "6 unidades",
+        "notas": "Alto en fibra (>3 g)"
+      },
+      {
+        "alimento": "Cereales desayuno (corn flakes)",
+        "gramos_ml": 40,
+        "medida": "1 taza",
+        "notas": ""
+      },
+      {
+        "alimento": "Cereales desayuno integrales",
+        "gramos_ml": 40,
+        "medida": "1 taza",
+        "notas": "Alto en fibra"
+      },
+      {
+        "alimento": "Tapioca seca",
+        "gramos_ml": 40,
+        "medida": "1/4 taza",
+        "notas": ""
+      },
+      {
+        "alimento": "Harina de maíz (polenta)",
+        "gramos_ml": 40,
+        "medida": "1/4 taza",
+        "notas": ""
+      },
+      {
+        "alimento": "Panqueque simple",
+        "gramos_ml": 60,
+        "medida": "1 unidad mediana",
+        "notas": ""
+      },
+      {
+        "alimento": "Arepa",
+        "gramos_ml": 60,
+        "medida": "1 pequeña",
+        "notas": ""
+      },
+      {
+        "alimento": "Cabritas (popcorn)",
+        "gramos_ml": 35,
+        "medida": "1 1/2 taza",
+        "notas": ""
+      }
+    ]
+  },
+  "Leguminosas secas": {
+    "kcal_por_porcion": 170,
+    "items": [
+      {
+        "alimento": "Porotos cocidos",
+        "gramos_ml": 140,
+        "medida": "3/4 taza",
+        "notas": ""
+      },
+      {
+        "alimento": "Garbanzos cocidos",
+        "gramos_ml": 140,
+        "medida": "3/4 taza",
+        "notas": ""
+      },
+      {
+        "alimento": "Lentejas cocidas",
+        "gramos_ml": 140,
+        "medida": "3/4 taza",
+        "notas": ""
+      },
+      {
+        "alimento": "Arvejas partidas cocidas",
+        "gramos_ml": 140,
+        "medida": "3/4 taza",
+        "notas": ""
+      },
+      {
+        "alimento": "Habas cocidas",
+        "gramos_ml": 140,
+        "medida": "3/4 taza",
+        "notas": ""
+      }
+    ]
+  },
+  "Verduras (consumo general)": {
+    "kcal_por_porcion": 30,
+    "items": [
+      {
+        "alimento": "Tomate",
+        "gramos_ml": 120,
+        "medida": "1 unidad mediana",
+        "notas": "Alto en potasio (>350 mg)"
+      },
+      {
+        "alimento": "Zanahoria",
+        "gramos_ml": 80,
+        "medida": "1 unidad mediana",
+        "notas": "Bajo en potasio (<200 mg)"
+      },
+      {
+        "alimento": "Zapallo italiano",
+        "gramos_ml": 150,
+        "medida": "1 taza",
+        "notas": "Moderado en potasio"
+      },
+      {
+        "alimento": "Brócoli",
+        "gramos_ml": 100,
+        "medida": "1 taza",
+        "notas": "Bajo en potasio"
+      },
+      {
+        "alimento": "Coliflor",
+        "gramos_ml": 100,
+        "medida": "1 taza",
+        "notas": "Bajo en potasio"
+      },
+      {
+        "alimento": "Cebolla",
+        "gramos_ml": 60,
+        "medida": "3/4 taza",
+        "notas": "Bajo en potasio"
+      },
+      {
+        "alimento": "Pimentón",
+        "gramos_ml": 80,
+        "medida": "3/4 taza",
+        "notas": "Bajo en potasio"
+      },
+      {
+        "alimento": "Betarraga",
+        "gramos_ml": 80,
+        "medida": "1/2 taza",
+        "notas": "Moderado en potasio"
+      },
+      {
+        "alimento": "Zapallo camote",
+        "gramos_ml": 120,
+        "medida": "3/4 taza",
+        "notas": "Moderado en potasio"
+      },
+      {
+        "alimento": "Berenjena",
+        "gramos_ml": 150,
+        "medida": "1 taza",
+        "notas": "Bajo en potasio"
+      }
+    ]
+  },
+  "Verduras (libre consumo)": {
+    "kcal_por_porcion": 10,
+    "items": [
+      {
+        "alimento": "Lechuga",
+        "gramos_ml": 50,
+        "medida": "1 taza",
+        "notas": "Bajo en potasio"
+      },
+      {
+        "alimento": "Espinaca cruda",
+        "gramos_ml": 50,
+        "medida": "1 taza",
+        "notas": "Moderado en potasio"
+      },
+      {
+        "alimento": "Acelga cruda",
+        "gramos_ml": 50,
+        "medida": "1 taza",
+        "notas": "Bajo en potasio"
+      },
+      {
+        "alimento": "Pepino ensalada",
+        "gramos_ml": 100,
+        "medida": "1/2 unidad",
+        "notas": "Bajo en potasio"
+      },
+      {
+        "alimento": "Apio",
+        "gramos_ml": 70,
+        "medida": "1 taza",
+        "notas": "Bajo en potasio"
+      },
+      {
+        "alimento": "Repollo",
+        "gramos_ml": 80,
+        "medida": "1 taza",
+        "notas": "Bajo en potasio"
+      }
+    ]
+  },
+  "Frutas": {
+    "kcal_por_porcion": 60,
+    "items": [
+      {
+        "alimento": "Manzana",
+        "gramos_ml": 100,
+        "medida": "1 unidad chica",
+        "notas": "Bajo en potasio"
+      },
+      {
+        "alimento": "Plátano",
+        "gramos_ml": 60,
+        "medida": "1/2 unidad",
+        "notas": "Alto en potasio"
+      },
+      {
+        "alimento": "Naranja",
+        "gramos_ml": 120,
+        "medida": "1 unidad mediana",
+        "notas": "Moderado en potasio"
+      },
+      {
+        "alimento": "Pera",
+        "gramos_ml": 100,
+        "medida": "1 unidad chica",
+        "notas": "Bajo en potasio"
+      },
+      {
+        "alimento": "Durazno",
+        "gramos_ml": 120,
+        "medida": "1 unidad mediana",
+        "notas": ""
+      },
+      {
+        "alimento": "Kiwi",
+        "gramos_ml": 100,
+        "medida": "1 unidad",
+        "notas": ""
+      },
+      {
+        "alimento": "Frutillas",
+        "gramos_ml": 150,
+        "medida": "1 taza",
+        "notas": "Bajo en potasio"
+      },
+      {
+        "alimento": "Uvas",
+        "gramos_ml": 90,
+        "medida": "15 unidades",
+        "notas": "Alto en potasio"
+      },
+      {
+        "alimento": "Melón",
+        "gramos_ml": 150,
+        "medida": "1 taza",
+        "notas": "Bajo en potasio"
+      },
+      {
+        "alimento": "Sandía",
+        "gramos_ml": 200,
+        "medida": "1 taza",
+        "notas": "Bajo en potasio"
+      }
+    ]
+  },
+  "Lácteos descremados": {
+    "kcal_por_porcion": 70,
+    "items": [
+      {
+        "alimento": "Leche descremada",
+        "gramos_ml": 200,
+        "medida": "1 taza",
+        "notas": ""
+      },
+      {
+        "alimento": "Yogur descremado sin azúcar",
+        "gramos_ml": 125,
+        "medida": "1 pote",
+        "notas": ""
+      },
+      {
+        "alimento": "Quesillo light",
+        "gramos_ml": 60,
+        "medida": "1 rebanada",
+        "notas": ""
+      }
+    ]
+  },
+  "Lácteos semidescremados": {
+    "kcal_por_porcion": 85,
+    "items": [
+      {
+        "alimento": "Leche semidescremada",
+        "gramos_ml": 200,
+        "medida": "1 taza",
+        "notas": ""
+      },
+      {
+        "alimento": "Yogur semidescremado",
+        "gramos_ml": 125,
+        "medida": "1 pote",
+        "notas": ""
+      }
+    ]
+  },
+  "Lácteos enteros": {
+    "kcal_por_porcion": 110,
+    "items": [
+      {
+        "alimento": "Leche entera",
+        "gramos_ml": 200,
+        "medida": "1 taza",
+        "notas": ""
+      },
+      {
+        "alimento": "Yogur entero",
+        "gramos_ml": 125,
+        "medida": "1 pote",
+        "notas": ""
+      },
+      {
+        "alimento": "Queso fresco",
+        "gramos_ml": 60,
+        "medida": "1 rebanada",
+        "notas": ""
+      }
+    ]
+  },
+  "Carnes bajas en grasa": {
+    "kcal_por_porcion": 65,
+    "items": [
+      {
+        "alimento": "Pechuga de pollo sin piel",
+        "gramos_ml": 50,
+        "medida": "1 trozo 6x6x1 cm",
+        "notas": ""
+      },
+      {
+        "alimento": "Pavo",
+        "gramos_ml": 50,
+        "medida": "1 trozo 6x6x1 cm",
+        "notas": ""
+      },
+      {
+        "alimento": "Atún al agua",
+        "gramos_ml": 60,
+        "medida": "1/3 taza",
+        "notas": ""
+      },
+      {
+        "alimento": "Merluza",
+        "gramos_ml": 80,
+        "medida": "1 trozo 10x6x1 cm",
+        "notas": ""
+      },
+      {
+        "alimento": "Claras de huevo",
+        "gramos_ml": 100,
+        "medida": "3 unidades",
+        "notas": ""
+      },
+      {
+        "alimento": "Posta negra",
+        "gramos_ml": 50,
+        "medida": "1 trozo 6x6x1 cm",
+        "notas": ""
+      }
+    ]
+  },
+  "Carnes altas en grasa": {
+    "kcal_por_porcion": 120,
+    "items": [
+      {
+        "alimento": "Vacuno graso (lomo vetado)",
+        "gramos_ml": 50,
+        "medida": "1 trozo 6x6x1 cm",
+        "notas": ""
+      },
+      {
+        "alimento": "Cerdo (costilla)",
+        "gramos_ml": 50,
+        "medida": "1 trozo 6x6x1 cm",
+        "notas": ""
+      },
+      {
+        "alimento": "Salmón",
+        "gramos_ml": 80,
+        "medida": "1 trozo 10x6x1 cm",
+        "notas": ""
+      },
+      {
+        "alimento": "Vienesa",
+        "gramos_ml": 50,
+        "medida": "1 unidad",
+        "notas": ""
+      },
+      {
+        "alimento": "Longaniza",
+        "gramos_ml": 25,
+        "medida": "1 rodaja",
+        "notas": ""
+      },
+      {
+        "alimento": "Huevo entero",
+        "gramos_ml": 55,
+        "medida": "1 unidad pequeña",
+        "notas": ""
+      }
+    ]
+  },
+  "Grasas / aceites": {
+    "kcal_por_porcion": 180,
+    "items": [
+      {
+        "alimento": "Aceite (oliva/canola/etc.)",
+        "gramos_ml": 20,
+        "medida": "4 cucharaditas",
+        "notas": ""
+      },
+      {
+        "alimento": "Margarina",
+        "gramos_ml": 30,
+        "medida": "4 cucharaditas",
+        "notas": ""
+      },
+      {
+        "alimento": "Mantequilla",
+        "gramos_ml": 24,
+        "medida": "4 cucharaditas",
+        "notas": ""
+      },
+      {
+        "alimento": "Mayonesa",
+        "gramos_ml": 28,
+        "medida": "1 cucharada",
+        "notas": ""
+      }
+    ]
+  },
+  "Alimentos ricos en lípidos (frutos secos/palta)": {
+    "kcal_por_porcion": 175,
+    "items": [
+      {
+        "alimento": "Palta",
+        "gramos_ml": 90,
+        "medida": "3 cucharadas",
+        "notas": "Grasa monoinsaturada"
+      },
+      {
+        "alimento": "Nueces",
+        "gramos_ml": 25,
+        "medida": "5 unidades",
+        "notas": "Grasa poliinsaturada"
+      },
+      {
+        "alimento": "Almendras",
+        "gramos_ml": 25,
+        "medida": "26 unidades",
+        "notas": "Grasa monoinsaturada"
+      },
+      {
+        "alimento": "Maní",
+        "gramos_ml": 30,
+        "medida": "30 unidades",
+        "notas": "Grasa monoinsaturada"
+      },
+      {
+        "alimento": "Castañas de cajú",
+        "gramos_ml": 30,
+        "medida": "12 unidades",
+        "notas": ""
+      }
+    ]
+  },
+  "Azúcares": {
+    "kcal_por_porcion": 20,
+    "items": [
+      {
+        "alimento": "Azúcar",
+        "gramos_ml": 5,
+        "medida": "1 cucharadita",
+        "notas": ""
+      },
+      {
+        "alimento": "Miel",
+        "gramos_ml": 5,
+        "medida": "1 cucharadita",
+        "notas": ""
+      },
+      {
+        "alimento": "Mermelada",
+        "gramos_ml": 10,
+        "medida": "1 cucharadita",
+        "notas": ""
+      },
+      {
+        "alimento": "Bebida azucarada",
+        "gramos_ml": 50,
+        "medida": "1/4 taza",
+        "notas": ""
+      },
+      {
+        "alimento": "Dulce de leche (manjar)",
+        "gramos_ml": 15,
+        "medida": "1 cucharada",
+        "notas": ""
+      }
+    ]
+  }
+}
